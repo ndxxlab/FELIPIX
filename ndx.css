@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Orbitron:wght@700&family=Dancing+Script:wght@700&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+     background: linear-gradient(135deg, #1a0000, #000033);
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+
+  overflow: auto;       /* permite rolagem */
+  min-height: 100vh;    /* garante pelo menos a altura da tela */
+
+  text-align: center;
+  padding: 40px;        /* afasta do topo, laterais e fundo */
+  box-sizing: border-box; 
+
+    }
+
+    .container {
+     padding: 30px;
+  max-width: 90%;
+  margin: 0 auto;       /* centraliza horizontalmente */
+  animation: fadeIn 1s;
+}
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #ff3366;
+      text-shadow: 0 0 15px #ff3366;
+    }
+
+    p {
+      font-size: 1.3rem;
+      margin: 18px 0;
+      line-height: 1.6;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 20px 15px;
+      padding: 16px 32px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-decoration: none;
+      color: #fff;
+      background: #330000;
+      border: 2px solid #ff3366;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 0 20px rgba(255, 51, 102, 0.6);
+    }
+
+    .btn:hover {
+      background: #ff3366;
+      color: #000;
+      transform: scale(1.1);
+      box-shadow: 0 0 30px rgba(255, 51, 102, 1);
+    }
+
+    .hidden { display: none; }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    .gallery img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border: 4px solid #ff3366;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 51, 102, 0.7);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+
+    .final-btn {
+      background: #006600 !important;
+      border-color: #00ff00 !important;
+      font-size: 1.8rem !important;
+      padding: 20px 40px !important;
+    }
+
+    .troll {
+      color: #ff0066;
+      font-size: 2rem;
+      font-weight: bold;
+      animation: shake 0.5s infinite;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
+    }

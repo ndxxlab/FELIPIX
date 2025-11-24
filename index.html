@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="ndx.css">
+</head>
+<body>
+  <!-- TELA INICIAL -->
+  <div id="inicio" class="container">
+    <h1>ATENÇÃO, PROFESSOR Felipe:</h1>
+    <p>Uma missão secreta foi ativada em seu nome.</p>
+    <p>Você aceita o desafio?</p>
+    <div>
+      <button class="btn" onclick="aceitar()">SIM</button>
+      <button class="btn" onclick="recusar()">NÃO</button>
+    </div>
+  </div>
+
+  <!-- TELA DE FALHA (NÃO) -->
+  <div id="falha" class="container hidden">
+    <p class="troll">VOCÊ NÃO TEM OPÇÃO, TROUXA!</p>
+    <p style="color:#fff; font-size:1.2rem;">Aceitando automaticamente em <span id="timer">3</span>...</p>
+  </div>
+
+  <!-- TELA DO CONVITE -->
+  <div id="convite" class="container hidden">
+    <h1>Professor Felipix,</h1>
+    
+    <p>Você não é só um professor. Você é <strong>o cara</strong>.</p>
+    <p>Nos ensinou que errar faz parte, que rir na aula é permitido, e que <em>ninguém aqui é perfeito — menos você, claro</em>.</p>
+    
+    <div class="gallery">
+      <img src="foto2.jpg" alt="Momento com a turma">
+       <img src="video.gif" alt="Momento com a turma">
+       <img src="foto3.jpg" alt="Momento com a turma">
+     
+      <!-- ADICIONE MAIS FOTOS AQUI (foto4.jpg, etc) -->
+    </div>
+
+    <p><strong>Por isso escolhemos você como nosso PADRINHO.</strong></p>
+    <p>Porque quem mais aguentaria essa turma doida? Só você, com paciência de monge e piadas de tiozão.</p>
+    <p>Você já é parte da nossa história. Agora falta só oficializar.</p>
+
+    <h2 style="color:#00ff00; margin:30px 0;">Quer ser nosso PADRINHO?</h2>
+
+    <button class="btn final-btn" onclick="aceitoFinal()">
+      SIM, COM ORGULHO! 🎓❤️
+    </button>
+    <br>
+    <button class="btn" style="background:#660000; border-color:#ff0066;" onclick="trollar()">
+      NÃO, TCHÊ!
+    </button>
+  </div>
+
+  <!-- TELA FINAL DE ACEITE -->
+  <div id="aceito" class="container hidden">
+    <h1 style="color:#00ff00; font-size:4rem;">ACEITO!!! 🎉</h1>
+    <p style="font-size:2rem; color:#fff;">Obrigado, Professor Felipe! Você é o MELHOR!</p>
+    <p style="color:#aaa;">(Agora é só aparecer na formatura com o terno mais feio que tiver)</p>
+  </div>
+</body>
+<script src="ndx.js"></script>
+</html>
